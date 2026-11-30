@@ -13,7 +13,8 @@ window.KALENDER_DATA = {
     "Timski",
     "z.B.Lukas",
     "Maria",
-    "swen"
+    "swen",
+    "Swen"
   ],
   "beers": {
     "1": {
