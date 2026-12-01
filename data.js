@@ -21,11 +21,11 @@ window.KALENDER_DATA = {
     "1": {
       "day": 1,
       "name": "Grimbergen Tripel",
-      "brewery": "Grimbergen",
+      "brewery": "Alken-Maes",
       "style": "Tripel",
       "abv": "8.5%",
       "addedBy": "Michael",
-      "updatedAt": "2026-12-01T07:22:38.591Z"
+      "updatedAt": "2026-12-01T08:29:02.823Z"
     },
     "2": {
       "day": 2,
