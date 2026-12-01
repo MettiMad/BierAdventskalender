@@ -20,12 +20,12 @@ window.KALENDER_DATA = {
   "beers": {
     "1": {
       "day": 1,
-      "name": "Test-Bier 1001",
-      "brewery": "Brauerei A",
-      "style": "Helles",
-      "abv": "5.2%",
-      "addedBy": "Sascha",
-      "updatedAt": "2026-11-17T06:19:13.714Z"
+      "name": "Grimbergen Tripel",
+      "brewery": "Grimbergen",
+      "style": "Tripel",
+      "abv": "8.5%",
+      "addedBy": "Michael",
+      "updatedAt": "2026-12-01T07:22:38.591Z"
     },
     "2": {
       "day": 2,
