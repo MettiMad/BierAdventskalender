@@ -139,6 +139,16 @@ window.KALENDER_DATA = {
         "total": 14,
         "comment": "",
         "updatedAt": "2026-12-01T19:45:26.344Z"
+      },
+      "Timski": {
+        "optik": 3,
+        "geruch": 6,
+        "geschmack": 12,
+        "mundgefuehl": 3,
+        "abgang": 6,
+        "total": 30,
+        "comment": "",
+        "updatedAt": "2026-12-01T19:51:19.000Z"
       }
     },
     "2": {
