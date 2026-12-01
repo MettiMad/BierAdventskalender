@@ -17,7 +17,8 @@ window.KALENDER_DATA = {
     "Swen",
     "Jörg",
     "Uwe",
-    "Tim"
+    "Tim",
+    "Franz"
   ],
   "beers": {
     "1": {
