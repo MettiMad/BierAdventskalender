@@ -131,14 +131,14 @@ window.KALENDER_DATA = {
         "updatedAt": "2026-12-01T18:51:01.463Z"
       },
       "Alex": {
-        "optik": 4,
+        "optik": 3,
         "geruch": 2,
         "geschmack": 3,
-        "mundgefuehl": 2,
+        "mundgefuehl": 4,
         "abgang": 2,
-        "total": 13,
+        "total": 14,
         "comment": "",
-        "updatedAt": "2026-12-01T19:43:55.506Z"
+        "updatedAt": "2026-12-01T19:45:26.344Z"
       }
     },
     "2": {
