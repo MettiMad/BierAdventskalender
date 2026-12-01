@@ -98,6 +98,16 @@ window.KALENDER_DATA = {
         "total": 35,
         "comment": "",
         "updatedAt": "2026-11-28T11:33:29.627Z"
+      },
+      "Uwe": {
+        "optik": 4,
+        "geruch": 5,
+        "geschmack": 18,
+        "mundgefuehl": 3,
+        "abgang": 8,
+        "total": 38,
+        "comment": "",
+        "updatedAt": "2026-12-01T17:29:44.503Z"
       }
     },
     "2": {
