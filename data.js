@@ -129,6 +129,16 @@ window.KALENDER_DATA = {
         "total": 32,
         "comment": "",
         "updatedAt": "2026-12-01T18:51:01.463Z"
+      },
+      "Alex": {
+        "optik": 4,
+        "geruch": 2,
+        "geschmack": 3,
+        "mundgefuehl": 2,
+        "abgang": 2,
+        "total": 13,
+        "comment": "",
+        "updatedAt": "2026-12-01T19:43:09.547Z"
       }
     },
     "2": {
