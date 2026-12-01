@@ -72,13 +72,13 @@ window.KALENDER_DATA = {
       },
       "Sascha": {
         "optik": 4,
-        "geruch": 3,
-        "geschmack": 18,
+        "geruch": 9,
+        "geschmack": 10,
         "mundgefuehl": 3,
         "abgang": 7,
-        "total": 35,
-        "comment": "Lecker Bierchen",
-        "updatedAt": "2026-11-17T06:19:36.859Z"
+        "total": 33,
+        "comment": "",
+        "updatedAt": "2026-12-01T18:46:46.452Z"
       },
       "Mathias": {
         "optik": 3,
