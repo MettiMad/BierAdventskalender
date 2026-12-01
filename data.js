@@ -79,14 +79,14 @@ window.KALENDER_DATA = {
         "updatedAt": "2026-11-17T06:19:36.859Z"
       },
       "Mathias": {
-        "optik": 4,
-        "geruch": 7,
-        "geschmack": 10,
+        "optik": 3,
+        "geruch": 6,
+        "geschmack": 12,
         "mundgefuehl": 3,
-        "abgang": 8,
-        "total": 32,
+        "abgang": 6,
+        "total": 30,
         "comment": "",
-        "updatedAt": "2026-11-17T06:45:27.292Z"
+        "updatedAt": "2026-12-01T07:29:17.290Z"
       },
       "z.B.Lukas": {
         "optik": 4,
