@@ -75,10 +75,10 @@ window.KALENDER_DATA = {
         "geruch": 9,
         "geschmack": 10,
         "mundgefuehl": 3,
-        "abgang": 6,
-        "total": 32,
+        "abgang": 5,
+        "total": 31,
         "comment": "",
-        "updatedAt": "2026-12-01T18:47:13.653Z"
+        "updatedAt": "2026-12-01T18:47:34.436Z"
       },
       "Mathias": {
         "optik": 3,
