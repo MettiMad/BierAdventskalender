@@ -122,13 +122,13 @@ window.KALENDER_DATA = {
       },
       "Maria": {
         "optik": 3,
-        "geruch": 5,
-        "geschmack": 10,
+        "geruch": 6,
+        "geschmack": 12,
         "mundgefuehl": 3,
-        "abgang": 7,
-        "total": 28,
+        "abgang": 8,
+        "total": 32,
         "comment": "",
-        "updatedAt": "2026-12-01T18:49:48.811Z"
+        "updatedAt": "2026-12-01T18:51:01.463Z"
       }
     },
     "2": {
