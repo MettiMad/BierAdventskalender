@@ -32,12 +32,12 @@ window.KALENDER_DATA = {
     },
     "2": {
       "day": 2,
-      "name": "Mönchshof hell",
-      "brewery": "Kulmbacher Brauerei",
+      "name": "Mönchshof Hell",
+      "brewery": "Kulmbacher Brauerei AG",
       "style": "Helles",
       "abv": "4.9%",
-      "addedBy": "Michael",
-      "updatedAt": "2026-12-02T06:01:42.122Z"
+      "addedBy": "Sascha",
+      "updatedAt": "2026-12-02T19:14:55.640Z"
     },
     "3": {
       "day": 3,
