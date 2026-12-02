@@ -32,12 +32,12 @@ window.KALENDER_DATA = {
     },
     "2": {
       "day": 2,
-      "name": "Test-Bier 1234",
-      "brewery": "Brauerei B",
-      "style": "Pils",
+      "name": "Mönchshof hell",
+      "brewery": "Kulmbacher Brauerei",
+      "style": "Helles",
       "abv": "4.9%",
       "addedBy": "Michael",
-      "updatedAt": "2026-11-16T15:09:54.204Z"
+      "updatedAt": "2026-12-02T06:01:42.122Z"
     },
     "3": {
       "day": 3,
