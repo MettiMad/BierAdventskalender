@@ -99,7 +99,7 @@ window.KALENDER_DATA = {
         "abgang": 7,
         "total": 30,
         "comment": "",
-        "updatedAt": "2026-12-02T17:15:18.094Z"
+        "updatedAt": "2026-12-02T17:15:53.500Z"
       },
       "Uwe": {
         "optik": 4,
