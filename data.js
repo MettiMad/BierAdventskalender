@@ -84,12 +84,12 @@ window.KALENDER_DATA = {
       "Mathias": {
         "optik": 3,
         "geruch": 6,
-        "geschmack": 12,
+        "geschmack": 14,
         "mundgefuehl": 3,
         "abgang": 6,
-        "total": 30,
+        "total": 32,
         "comment": "",
-        "updatedAt": "2026-12-01T07:29:17.290Z"
+        "updatedAt": "2026-12-02T17:51:44.236Z"
       },
       "z.B.Lukas": {
         "optik": 4,
