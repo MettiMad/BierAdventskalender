@@ -160,6 +160,16 @@ window.KALENDER_DATA = {
         "total": 33,
         "comment": "",
         "updatedAt": "2026-12-02T06:04:54.889Z"
+      },
+      "Arthur": {
+        "optik": 4,
+        "geruch": 6,
+        "geschmack": 10,
+        "mundgefuehl": 2,
+        "abgang": 4,
+        "total": 26,
+        "comment": "War nicht meins irgendwie...",
+        "updatedAt": "2026-12-02T16:37:58.551Z"
       }
     },
     "2": {
