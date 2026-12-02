@@ -41,12 +41,12 @@ window.KALENDER_DATA = {
     },
     "3": {
       "day": 3,
-      "name": "Mekatzer",
-      "brewery": "",
-      "style": "",
-      "abv": "",
-      "addedBy": "Dirk",
-      "updatedAt": "2026-11-16T12:13:52.053Z"
+      "name": "San Miguel",
+      "brewery": "Anheuser-Busch inBev DEUTSCHLAND",
+      "style": "Lager",
+      "abv": "5,4",
+      "addedBy": "Alex",
+      "updatedAt": "2026-12-02T23:25:45.683Z"
     },
     "17": {
       "day": 17,
