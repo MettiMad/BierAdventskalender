@@ -48,6 +48,15 @@ window.KALENDER_DATA = {
       "addedBy": "Alex",
       "updatedAt": "2026-12-02T23:25:45.683Z"
     },
+    "4": {
+      "day": 4,
+      "name": "Pilsatorpilsener",
+      "brewery": "",
+      "style": "",
+      "abv": "",
+      "addedBy": "Alex",
+      "updatedAt": "2026-12-02T23:26:53.950Z"
+    },
     "17": {
       "day": 17,
       "name": "Gutmann",
