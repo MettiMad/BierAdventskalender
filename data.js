@@ -94,12 +94,12 @@ window.KALENDER_DATA = {
       "z.B.Lukas": {
         "optik": 4,
         "geruch": 2,
-        "geschmack": 17,
-        "mundgefuehl": 5,
+        "geschmack": 13,
+        "mundgefuehl": 4,
         "abgang": 7,
-        "total": 35,
+        "total": 30,
         "comment": "",
-        "updatedAt": "2026-11-28T11:33:29.627Z"
+        "updatedAt": "2026-12-02T17:15:18.094Z"
       },
       "Uwe": {
         "optik": 4,
