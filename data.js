@@ -47,6 +47,15 @@ window.KALENDER_DATA = {
       "abv": "",
       "addedBy": "Dirk",
       "updatedAt": "2026-11-16T12:13:52.053Z"
+    },
+    "17": {
+      "day": 17,
+      "name": "Gutmann",
+      "brewery": "",
+      "style": "Hefeweizen",
+      "abv": "5,2%",
+      "addedBy": "z.B.Lukas",
+      "updatedAt": "2026-12-02T19:37:11.054Z"
     }
   },
   "ratings": {
