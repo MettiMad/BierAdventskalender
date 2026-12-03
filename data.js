@@ -293,14 +293,14 @@ window.KALENDER_DATA = {
         "updatedAt": "2026-11-16T12:13:53.846Z"
       },
       "Michael": {
-        "optik": 5,
-        "geruch": 10,
-        "geschmack": 20,
-        "mundgefuehl": 5,
-        "abgang": 10,
-        "total": 50,
+        "optik": 3,
+        "geruch": 4,
+        "geschmack": 12,
+        "mundgefuehl": 2,
+        "abgang": 4,
+        "total": 25,
         "comment": "",
-        "updatedAt": "2026-11-16T12:16:06.572Z"
+        "updatedAt": "2026-12-03T17:17:31.869Z"
       },
       "Alex": {
         "optik": 5,
