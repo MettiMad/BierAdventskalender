@@ -345,12 +345,12 @@ window.KALENDER_DATA = {
       "Sascha": {
         "optik": 4,
         "geruch": 7,
-        "geschmack": 17,
+        "geschmack": 15,
         "mundgefuehl": 3,
         "abgang": 9,
-        "total": 40,
+        "total": 38,
         "comment": "",
-        "updatedAt": "2026-12-03T19:31:46.359Z"
+        "updatedAt": "2026-12-03T19:31:54.856Z"
       }
     }
   }
