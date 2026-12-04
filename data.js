@@ -57,6 +57,15 @@ window.KALENDER_DATA = {
       "addedBy": "Michael",
       "updatedAt": "2026-12-04T10:05:59.444Z"
     },
+    "5": {
+      "day": 5,
+      "name": "Flötzinger Hell",
+      "brewery": "Privatbrauerrei Rosenheim 1543",
+      "style": "Rosenheimer Lager",
+      "abv": "5,2",
+      "addedBy": "Alex",
+      "updatedAt": "2026-12-04T23:52:39.022Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
