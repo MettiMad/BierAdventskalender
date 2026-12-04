@@ -362,6 +362,18 @@ window.KALENDER_DATA = {
         "comment": "",
         "updatedAt": "2026-12-04T06:32:59.060Z"
       }
+    },
+    "4": {
+      "Mathias": {
+        "optik": 3,
+        "geruch": 6,
+        "geschmack": 13,
+        "mundgefuehl": 3,
+        "abgang": 6,
+        "total": 31,
+        "comment": "",
+        "updatedAt": "2026-12-04T20:38:50.400Z"
+      }
     }
   }
 };
