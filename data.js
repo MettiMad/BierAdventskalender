@@ -381,8 +381,8 @@ window.KALENDER_DATA = {
         "mundgefuehl": 2,
         "abgang": 5,
         "total": 22,
-        "comment": "",
-        "updatedAt": "2026-12-04T23:45:45.667Z"
+        "comment": "Hatte vorher nen halben kasten Augustiner.. danach echt nicht ne Wohltat",
+        "updatedAt": "2026-12-04T23:46:50.862Z"
       }
     }
   }
