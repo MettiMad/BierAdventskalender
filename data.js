@@ -50,12 +50,12 @@ window.KALENDER_DATA = {
     },
     "4": {
       "day": 4,
-      "name": "Pilsatorpilsener",
-      "brewery": "",
-      "style": "",
-      "abv": "",
-      "addedBy": "Alex",
-      "updatedAt": "2026-12-02T23:26:53.950Z"
+      "name": "Tegernseer hell",
+      "brewery": "Herzoglich Bayerischen Brauhaus Tegernsee",
+      "style": "Helles",
+      "abv": "4.8",
+      "addedBy": "Michael",
+      "updatedAt": "2026-12-04T10:05:59.444Z"
     },
     "13": {
       "day": 13,
