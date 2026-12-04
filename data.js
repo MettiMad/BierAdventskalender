@@ -393,6 +393,18 @@ window.KALENDER_DATA = {
         "comment": "Hatte vorher nen halben kasten Augustiner.. danach echt nicht ne Wohltat",
         "updatedAt": "2026-12-04T23:46:50.862Z"
       }
+    },
+    "5": {
+      "Alex": {
+        "optik": 4,
+        "geruch": 9,
+        "geschmack": 18,
+        "mundgefuehl": 4,
+        "abgang": 9,
+        "total": 44,
+        "comment": "",
+        "updatedAt": "2026-12-04T23:53:08.493Z"
+      }
     }
   }
 };
