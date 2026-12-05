@@ -392,6 +392,16 @@ window.KALENDER_DATA = {
         "total": 22,
         "comment": "Hatte vorher nen halben kasten Augustiner.. danach echt nicht ne Wohltat",
         "updatedAt": "2026-12-04T23:46:50.862Z"
+      },
+      "Timski": {
+        "optik": 4,
+        "geruch": 7,
+        "geschmack": 15,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 38,
+        "comment": "",
+        "updatedAt": "2026-12-05T12:29:50.065Z"
       }
     },
     "5": {
