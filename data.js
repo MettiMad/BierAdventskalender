@@ -66,6 +66,15 @@ window.KALENDER_DATA = {
       "addedBy": "Alex",
       "updatedAt": "2026-12-04T23:52:39.022Z"
     },
+    "6": {
+      "day": 6,
+      "name": "Wickühler Pilsener",
+      "brewery": "",
+      "style": "",
+      "abv": "",
+      "addedBy": "z.B.Lukas",
+      "updatedAt": "2026-12-06T13:21:26.993Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
