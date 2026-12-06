@@ -68,12 +68,12 @@ window.KALENDER_DATA = {
     },
     "6": {
       "day": 6,
-      "name": "Wickühler Pilsener",
+      "name": "Wicküler Pilsener",
       "brewery": "",
       "style": "",
       "abv": "",
       "addedBy": "z.B.Lukas",
-      "updatedAt": "2026-12-06T13:21:26.993Z"
+      "updatedAt": "2026-12-06T13:21:53.329Z"
     },
     "13": {
       "day": 13,
