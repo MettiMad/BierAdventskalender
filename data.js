@@ -63,8 +63,8 @@ window.KALENDER_DATA = {
       "brewery": "Privatbrauerrei Rosenheim 1543",
       "style": "Rosenheimer Lager",
       "abv": "5,2",
-      "addedBy": "Alex",
-      "updatedAt": "2026-12-04T23:52:39.022Z"
+      "addedBy": "z.B.Lukas",
+      "updatedAt": "2026-12-06T13:17:30.868Z"
     },
     "13": {
       "day": 13,
