@@ -370,6 +370,16 @@ window.KALENDER_DATA = {
         "total": 26,
         "comment": "",
         "updatedAt": "2026-12-04T06:32:59.060Z"
+      },
+      "z.B.Lukas": {
+        "optik": 4,
+        "geruch": 3,
+        "geschmack": 8,
+        "mundgefuehl": 3,
+        "abgang": 6,
+        "total": 24,
+        "comment": "",
+        "updatedAt": "2026-12-06T13:17:03.058Z"
       }
     },
     "4": {
