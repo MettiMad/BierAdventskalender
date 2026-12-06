@@ -63,8 +63,8 @@ window.KALENDER_DATA = {
       "brewery": "Privatbrauerrei Rosenheim 1543",
       "style": "Rosenheimer Lager",
       "abv": "5,2",
-      "addedBy": "z.B.Lukas",
-      "updatedAt": "2026-12-06T13:17:30.868Z"
+      "addedBy": "Alex",
+      "updatedAt": "2026-12-04T23:52:39.022Z"
     },
     "13": {
       "day": 13,
@@ -464,6 +464,16 @@ window.KALENDER_DATA = {
         "total": 43,
         "comment": "",
         "updatedAt": "2026-12-05T19:57:10.794Z"
+      },
+      "z.B.Lukas": {
+        "optik": 4,
+        "geruch": 9,
+        "geschmack": 18,
+        "mundgefuehl": 5,
+        "abgang": 9,
+        "total": 45,
+        "comment": "",
+        "updatedAt": "2026-12-06T13:17:52.546Z"
       }
     }
   }
