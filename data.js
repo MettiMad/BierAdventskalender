@@ -76,6 +76,15 @@ window.KALENDER_DATA = {
       "addedBy": "z.B.Lukas",
       "updatedAt": "2026-12-06T13:21:53.329Z"
     },
+    "7": {
+      "day": 7,
+      "name": "Zirndorfer Hell",
+      "brewery": "Zirnsdorfer Bräuschank GmbH",
+      "style": "Hell",
+      "abv": "4,8",
+      "addedBy": "Alex",
+      "updatedAt": "2026-12-07T13:55:28.459Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
