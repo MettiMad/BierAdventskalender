@@ -556,6 +556,18 @@ window.KALENDER_DATA = {
         "comment": "",
         "updatedAt": "2026-12-07T07:43:55.429Z"
       }
+    },
+    "7": {
+      "Alex": {
+        "optik": 3,
+        "geruch": 7,
+        "geschmack": 14,
+        "mundgefuehl": 4,
+        "abgang": 5,
+        "total": 33,
+        "comment": "",
+        "updatedAt": "2026-12-07T14:05:54.046Z"
+      }
     }
   }
 };
