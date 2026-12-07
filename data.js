@@ -98,14 +98,14 @@ window.KALENDER_DATA = {
   "ratings": {
     "1": {
       "Dirk": {
-        "optik": 5,
-        "geruch": 5,
-        "geschmack": 10,
-        "mundgefuehl": 3,
-        "abgang": 5,
-        "total": 28,
+        "optik": 3,
+        "geruch": 4,
+        "geschmack": 7,
+        "mundgefuehl": 2,
+        "abgang": 6,
+        "total": 22,
         "comment": "",
-        "updatedAt": "2026-11-16T12:13:06.357Z"
+        "updatedAt": "2026-12-07T13:36:43.477Z"
       },
       "Michael": {
         "optik": 5,
@@ -300,14 +300,14 @@ window.KALENDER_DATA = {
         "updatedAt": "2026-12-02T20:34:04.464Z"
       },
       "Dirk": {
-        "optik": 4,
-        "geruch": 6,
-        "geschmack": 15,
-        "mundgefuehl": 4,
-        "abgang": 7,
-        "total": 36,
+        "optik": 3,
+        "geruch": 5,
+        "geschmack": 10,
+        "mundgefuehl": 3,
+        "abgang": 5,
+        "total": 26,
         "comment": "",
-        "updatedAt": "2026-12-07T13:36:17.540Z"
+        "updatedAt": "2026-12-07T13:35:44.378Z"
       }
     },
     "3": {
@@ -514,16 +514,6 @@ window.KALENDER_DATA = {
         "total": 33,
         "comment": "",
         "updatedAt": "2026-12-07T13:35:09.543Z"
-      },
-      "Dirk": {
-        "optik": 3,
-        "geruch": 7,
-        "geschmack": 13,
-        "mundgefuehl": 3,
-        "abgang": 7,
-        "total": 33,
-        "comment": "",
-        "updatedAt": "2026-12-07T13:35:59.508Z"
       }
     },
     "6": {
