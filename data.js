@@ -85,6 +85,15 @@ window.KALENDER_DATA = {
       "addedBy": "Alex",
       "updatedAt": "2026-12-07T13:55:28.459Z"
     },
+    "8": {
+      "day": 8,
+      "name": "Leffe",
+      "brewery": "In Bev Belgien",
+      "style": "Blond",
+      "abv": "6,6",
+      "addedBy": "Alex",
+      "updatedAt": "2026-12-08T16:09:16.636Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
