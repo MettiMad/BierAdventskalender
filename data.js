@@ -96,12 +96,12 @@ window.KALENDER_DATA = {
     },
     "9": {
       "day": 9,
-      "name": "Weihenstephaner Hefe Weissbier",
+      "name": "Weihenstephaner",
       "brewery": "Weihenstephan",
-      "style": "Weissbier",
-      "abv": "5,4",
-      "addedBy": "Mathias",
-      "updatedAt": "2026-12-09T18:13:42.657Z"
+      "style": "Weizen",
+      "abv": "",
+      "addedBy": "Sascha",
+      "updatedAt": "2026-12-09T20:22:53.011Z"
     },
     "13": {
       "day": 13,
