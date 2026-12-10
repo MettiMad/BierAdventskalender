@@ -104,6 +104,15 @@ window.KALENDER_DATA = {
       "addedBy": "Sascha",
       "updatedAt": "2026-12-09T20:22:53.011Z"
     },
+    "10": {
+      "day": 10,
+      "name": "Grolsch",
+      "brewery": "Grolsch Bierbrouwerij",
+      "style": "Bier",
+      "abv": "5,0",
+      "addedBy": "Maria",
+      "updatedAt": "2026-12-10T18:11:06.670Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
