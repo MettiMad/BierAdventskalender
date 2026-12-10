@@ -700,6 +700,18 @@ window.KALENDER_DATA = {
         "comment": "",
         "updatedAt": "2026-12-09T20:56:00.920Z"
       }
+    },
+    "10": {
+      "Maria": {
+        "optik": 2,
+        "geruch": 6,
+        "geschmack": 11,
+        "mundgefuehl": 2,
+        "abgang": 3,
+        "total": 24,
+        "comment": "",
+        "updatedAt": "2026-12-10T18:11:43.831Z"
+      }
     }
   }
 };
