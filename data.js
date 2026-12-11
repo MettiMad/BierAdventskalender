@@ -754,14 +754,14 @@ window.KALENDER_DATA = {
         "updatedAt": "2026-12-11T19:38:45.924Z"
       },
       "Sascha": {
-        "optik": 2,
+        "optik": 3,
         "geruch": 4,
         "geschmack": 10,
-        "mundgefuehl": 3,
+        "mundgefuehl": 2,
         "abgang": 6,
         "total": 25,
         "comment": "",
-        "updatedAt": "2026-12-11T22:33:15.203Z"
+        "updatedAt": "2026-12-11T22:33:32.296Z"
       }
     }
   }
