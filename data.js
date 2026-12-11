@@ -113,6 +113,15 @@ window.KALENDER_DATA = {
       "addedBy": "Maria",
       "updatedAt": "2026-12-10T18:11:06.670Z"
     },
+    "11": {
+      "day": 11,
+      "name": "Mönchshof Hell",
+      "brewery": "Kulmbacher Brauerei AG",
+      "style": "Hell",
+      "abv": "4,9",
+      "addedBy": "Mathias",
+      "updatedAt": "2026-12-11T19:37:46.934Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
