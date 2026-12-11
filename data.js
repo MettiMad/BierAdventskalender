@@ -735,13 +735,13 @@ window.KALENDER_DATA = {
     "11": {
       "Mathias": {
         "optik": 3,
-        "geruch": 5,
-        "geschmack": 10,
+        "geruch": 6,
+        "geschmack": 12,
         "mundgefuehl": 3,
-        "abgang": 5,
-        "total": 26,
+        "abgang": 6,
+        "total": 30,
         "comment": "",
-        "updatedAt": "2026-12-11T19:37:48.265Z"
+        "updatedAt": "2026-12-11T19:38:09.020Z"
       }
     }
   }
