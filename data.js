@@ -122,6 +122,15 @@ window.KALENDER_DATA = {
       "addedBy": "Mathias",
       "updatedAt": "2026-12-11T19:37:46.934Z"
     },
+    "12": {
+      "day": 12,
+      "name": "Hasen",
+      "brewery": "Hasen Original",
+      "style": "Naturtrübes Kellerbier",
+      "abv": "",
+      "addedBy": "z.B. Lukas",
+      "updatedAt": "2026-12-12T19:53:16.419Z"
+    },
     "13": {
       "day": 13,
       "name": "Engel",
