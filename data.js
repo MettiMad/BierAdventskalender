@@ -134,11 +134,11 @@ window.KALENDER_DATA = {
     "13": {
       "day": 13,
       "name": "Engel",
-      "brewery": "",
-      "style": "",
+      "brewery": "Biermanufaktur seit 1738",
+      "style": "Kellerbier naturtrüb",
       "abv": "",
-      "addedBy": "Alex",
-      "updatedAt": "2026-12-02T23:27:32.459Z"
+      "addedBy": "z.B. Lukas",
+      "updatedAt": "2026-12-13T19:43:23.648Z"
     },
     "17": {
       "day": 17,
