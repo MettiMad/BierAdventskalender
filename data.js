@@ -855,6 +855,16 @@ window.KALENDER_DATA = {
         "total": 38,
         "comment": "",
         "updatedAt": "2026-12-13T19:43:32.465Z"
+      },
+      "Mathias": {
+        "optik": 3,
+        "geruch": 6,
+        "geschmack": 14,
+        "mundgefuehl": 3,
+        "abgang": 6,
+        "total": 32,
+        "comment": "",
+        "updatedAt": "2026-12-13T20:42:51.290Z"
       }
     },
     "14": {
