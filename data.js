@@ -140,6 +140,15 @@ window.KALENDER_DATA = {
       "addedBy": "z.B. Lukas",
       "updatedAt": "2026-12-13T19:43:23.648Z"
     },
+    "14": {
+      "day": 14,
+      "name": "Paula er Oktoberfest Bier",
+      "brewery": "",
+      "style": "",
+      "abv": "",
+      "addedBy": "z.B. Lukas",
+      "updatedAt": "2026-12-13T19:44:56.201Z"
+    },
     "17": {
       "day": 17,
       "name": "Gutmann",
