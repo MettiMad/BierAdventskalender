@@ -536,16 +536,6 @@ window.KALENDER_DATA = {
         "total": 39,
         "comment": "",
         "updatedAt": "2026-12-08T18:01:19.776Z"
-      },
-      "Arthur": {
-        "optik": 4,
-        "geruch": 8,
-        "geschmack": 14,
-        "mundgefuehl": 4,
-        "abgang": 8,
-        "total": 38,
-        "comment": "",
-        "updatedAt": "2026-12-13T19:48:31.144Z"
       }
     },
     "5": {
@@ -608,6 +598,16 @@ window.KALENDER_DATA = {
         "total": 33,
         "comment": "",
         "updatedAt": "2026-12-07T13:35:09.543Z"
+      },
+      "Arthur": {
+        "optik": 4,
+        "geruch": 8,
+        "geschmack": 15,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 39,
+        "comment": "",
+        "updatedAt": "2026-12-13T19:49:30.427Z"
       }
     },
     "6": {
@@ -650,16 +650,6 @@ window.KALENDER_DATA = {
         "total": 29,
         "comment": "",
         "updatedAt": "2026-12-08T16:11:19.719Z"
-      },
-      "Arthur": {
-        "optik": 4,
-        "geruch": 6,
-        "geschmack": 15,
-        "mundgefuehl": 5,
-        "abgang": 7,
-        "total": 37,
-        "comment": "",
-        "updatedAt": "2026-12-13T19:49:11.090Z"
       }
     },
     "7": {
