@@ -142,12 +142,12 @@ window.KALENDER_DATA = {
     },
     "14": {
       "day": 14,
-      "name": "Paula er Oktoberfest Bier",
-      "brewery": "",
+      "name": "Paulaner Oktoberfest Bier",
+      "brewery": "Paulaner",
       "style": "",
       "abv": "",
       "addedBy": "z.B. Lukas",
-      "updatedAt": "2026-12-13T19:44:56.201Z"
+      "updatedAt": "2026-12-13T19:45:55.426Z"
     },
     "17": {
       "day": 17,
