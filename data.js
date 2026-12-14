@@ -577,16 +577,6 @@ window.KALENDER_DATA = {
         "total": 29,
         "comment": "",
         "updatedAt": "2026-12-13T20:46:02.903Z"
-      },
-      "Swen": {
-        "optik": 3,
-        "geruch": 6,
-        "geschmack": 16,
-        "mundgefuehl": 4,
-        "abgang": 8,
-        "total": 37,
-        "comment": "",
-        "updatedAt": "2026-12-14T10:14:04.057Z"
       }
     },
     "5": {
@@ -659,6 +649,16 @@ window.KALENDER_DATA = {
         "total": 36,
         "comment": "",
         "updatedAt": "2026-12-13T20:46:33.348Z"
+      },
+      "Swen": {
+        "optik": 4,
+        "geruch": 8,
+        "geschmack": 18,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 42,
+        "comment": "",
+        "updatedAt": "2026-12-14T10:14:26.654Z"
       }
     },
     "6": {
