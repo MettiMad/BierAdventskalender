@@ -857,6 +857,16 @@ window.KALENDER_DATA = {
         "total": 35,
         "comment": "",
         "updatedAt": "2026-12-13T12:32:59.147Z"
+      },
+      "Swen": {
+        "optik": 4,
+        "geruch": 6,
+        "geschmack": 15,
+        "mundgefuehl": 4,
+        "abgang": 7,
+        "total": 36,
+        "comment": "",
+        "updatedAt": "2026-12-14T10:15:44.139Z"
       }
     },
     "10": {
