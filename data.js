@@ -577,6 +577,16 @@ window.KALENDER_DATA = {
         "total": 29,
         "comment": "",
         "updatedAt": "2026-12-13T20:46:02.903Z"
+      },
+      "Swen": {
+        "optik": 3,
+        "geruch": 6,
+        "geschmack": 16,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 37,
+        "comment": "",
+        "updatedAt": "2026-12-14T10:14:04.057Z"
       }
     },
     "5": {
@@ -649,16 +659,6 @@ window.KALENDER_DATA = {
         "total": 36,
         "comment": "",
         "updatedAt": "2026-12-13T20:46:33.348Z"
-      },
-      "Swen": {
-        "optik": 4,
-        "geruch": 8,
-        "geschmack": 18,
-        "mundgefuehl": 4,
-        "abgang": 8,
-        "total": 42,
-        "comment": "",
-        "updatedAt": "2026-12-14T10:14:26.654Z"
       }
     },
     "6": {
@@ -721,6 +721,16 @@ window.KALENDER_DATA = {
         "total": 10,
         "comment": "",
         "updatedAt": "2026-12-13T20:47:20.593Z"
+      },
+      "Swen": {
+        "optik": 3,
+        "geruch": 4,
+        "geschmack": 5,
+        "mundgefuehl": 3,
+        "abgang": 4,
+        "total": 19,
+        "comment": "",
+        "updatedAt": "2026-12-14T10:14:43.165Z"
       }
     },
     "7": {
@@ -763,16 +773,6 @@ window.KALENDER_DATA = {
         "total": 31,
         "comment": "",
         "updatedAt": "2026-12-13T20:47:46.836Z"
-      },
-      "Swen": {
-        "optik": 4,
-        "geruch": 4,
-        "geschmack": 12,
-        "mundgefuehl": 4,
-        "abgang": 7,
-        "total": 31,
-        "comment": "",
-        "updatedAt": "2026-12-14T10:15:05.928Z"
       }
     },
     "8": {
@@ -805,6 +805,16 @@ window.KALENDER_DATA = {
         "total": 29,
         "comment": "",
         "updatedAt": "2026-12-08T20:44:12.173Z"
+      },
+      "Swen": {
+        "optik": 5,
+        "geruch": 7,
+        "geschmack": 18,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 42,
+        "comment": "",
+        "updatedAt": "2026-12-14T10:15:26.980Z"
       }
     },
     "9": {
