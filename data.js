@@ -120,8 +120,8 @@ window.KALENDER_DATA = {
       "brewery": "Kulmbacher Brauerei AG",
       "style": "Hell",
       "abv": "4,9",
-      "addedBy": "Mathias",
-      "updatedAt": "2026-12-11T19:37:46.934Z"
+      "addedBy": "Tim",
+      "updatedAt": "2026-12-15T16:59:51.974Z"
     },
     "12": {
       "day": 12,
