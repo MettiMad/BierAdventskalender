@@ -1065,6 +1065,16 @@ window.KALENDER_DATA = {
         "total": 41,
         "comment": "",
         "updatedAt": "2026-12-14T20:57:59.527Z"
+      },
+      "Sascha": {
+        "optik": 3,
+        "geruch": 7,
+        "geschmack": 15,
+        "mundgefuehl": 3,
+        "abgang": 8,
+        "total": 36,
+        "comment": "",
+        "updatedAt": "2026-12-15T21:00:20.264Z"
       }
     },
     "14": {
