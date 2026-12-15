@@ -150,6 +150,15 @@ window.KALENDER_DATA = {
       "addedBy": "z.B. Lukas",
       "updatedAt": "2026-12-13T19:45:55.426Z"
     },
+    "15": {
+      "day": 15,
+      "name": "Bayreuther Hell",
+      "brewery": "Bayreuther Bierbrauerei",
+      "style": "",
+      "abv": "",
+      "addedBy": "Sascha",
+      "updatedAt": "2026-12-15T21:02:27.695Z"
+    },
     "17": {
       "day": 17,
       "name": "Gutmann",
@@ -1074,7 +1083,7 @@ window.KALENDER_DATA = {
         "abgang": 8,
         "total": 36,
         "comment": "",
-        "updatedAt": "2026-12-15T21:00:20.264Z"
+        "updatedAt": "2026-12-15T21:00:20.378Z"
       }
     },
     "14": {
@@ -1102,11 +1111,11 @@ window.KALENDER_DATA = {
         "optik": 3,
         "geruch": 6,
         "geschmack": 17,
-        "mundgefuehl": 3,
-        "abgang": 8,
+        "mundgefuehl": 4,
+        "abgang": 7,
         "total": 37,
         "comment": "",
-        "updatedAt": "2026-12-15T21:01:29.284Z"
+        "updatedAt": "2026-12-15T21:00:42.899Z"
       }
     }
   }
