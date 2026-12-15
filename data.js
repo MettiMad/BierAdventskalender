@@ -1074,7 +1074,7 @@ window.KALENDER_DATA = {
         "abgang": 8,
         "total": 36,
         "comment": "",
-        "updatedAt": "2026-12-15T21:00:20.378Z"
+        "updatedAt": "2026-12-15T21:00:20.264Z"
       }
     },
     "14": {
@@ -1102,11 +1102,11 @@ window.KALENDER_DATA = {
         "optik": 3,
         "geruch": 6,
         "geschmack": 17,
-        "mundgefuehl": 4,
-        "abgang": 7,
+        "mundgefuehl": 3,
+        "abgang": 8,
         "total": 37,
         "comment": "",
-        "updatedAt": "2026-12-15T21:00:42.899Z"
+        "updatedAt": "2026-12-15T21:01:29.284Z"
       }
     }
   }
