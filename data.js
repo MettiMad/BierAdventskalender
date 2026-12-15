@@ -961,6 +961,16 @@ window.KALENDER_DATA = {
         "total": 25,
         "comment": "",
         "updatedAt": "2026-12-11T22:33:32.296Z"
+      },
+      "Tim": {
+        "optik": 4,
+        "geruch": 7,
+        "geschmack": 18,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 41,
+        "comment": "",
+        "updatedAt": "2026-12-15T16:59:55.123Z"
       }
     },
     "12": {
