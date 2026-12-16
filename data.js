@@ -159,6 +159,15 @@ window.KALENDER_DATA = {
       "addedBy": "Sascha",
       "updatedAt": "2026-12-15T21:02:27.695Z"
     },
+    "16": {
+      "day": 16,
+      "name": "Superbock",
+      "brewery": "Cerveza Portugal",
+      "style": "",
+      "abv": "",
+      "addedBy": "z.B. Lukas",
+      "updatedAt": "2026-12-16T18:35:14.369Z"
+    },
     "17": {
       "day": 17,
       "name": "Gutmann",
