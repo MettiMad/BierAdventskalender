@@ -177,6 +177,15 @@ window.KALENDER_DATA = {
       "addedBy": "z.B.Lukas",
       "updatedAt": "2026-12-02T19:37:11.054Z"
     },
+    "19": {
+      "day": 19,
+      "name": "Veltins helles",
+      "brewery": "Veltins",
+      "style": "Helles Lager",
+      "abv": "",
+      "addedBy": "Sascha",
+      "updatedAt": "2026-12-20T19:25:28.603Z"
+    },
     "20": {
       "day": 20,
       "name": "Mösen Liesl",
