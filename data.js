@@ -176,6 +176,15 @@ window.KALENDER_DATA = {
       "abv": "5,2%",
       "addedBy": "z.B.Lukas",
       "updatedAt": "2026-12-02T19:37:11.054Z"
+    },
+    "20": {
+      "day": 20,
+      "name": "Mösen Liesl",
+      "brewery": "Arcobräu Moos",
+      "style": "Helles",
+      "abv": "5,3",
+      "addedBy": "Arthur",
+      "updatedAt": "2026-12-20T18:23:16.873Z"
     }
   },
   "ratings": {
