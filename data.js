@@ -194,6 +194,15 @@ window.KALENDER_DATA = {
       "abv": "5,3",
       "addedBy": "Arthur",
       "updatedAt": "2026-12-20T18:23:16.873Z"
+    },
+    "21": {
+      "day": 21,
+      "name": "Keiler Pils",
+      "brewery": "Natürlich Saugut",
+      "style": "",
+      "abv": "",
+      "addedBy": "z.B. Lukas",
+      "updatedAt": "2026-12-21T06:36:41.842Z"
     }
   },
   "ratings": {
