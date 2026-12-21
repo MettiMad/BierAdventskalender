@@ -1293,6 +1293,16 @@ window.KALENDER_DATA = {
         "total": 34,
         "comment": "",
         "updatedAt": "2026-12-20T19:24:02.877Z"
+      },
+      "z.B. Lukas": {
+        "optik": 5,
+        "geruch": 5,
+        "geschmack": 18,
+        "mundgefuehl": 4,
+        "abgang": 9,
+        "total": 41,
+        "comment": "",
+        "updatedAt": "2026-12-21T06:35:32.195Z"
       }
     }
   }
