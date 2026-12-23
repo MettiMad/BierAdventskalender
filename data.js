@@ -203,6 +203,15 @@ window.KALENDER_DATA = {
       "abv": "",
       "addedBy": "z.B. Lukas",
       "updatedAt": "2026-12-21T06:36:41.842Z"
+    },
+    "23": {
+      "day": 23,
+      "name": "Nürnberger Rotbier",
+      "brewery": "Tucher",
+      "style": "Rotbier",
+      "abv": "5.5",
+      "addedBy": "Dirk",
+      "updatedAt": "2026-12-23T12:18:44.706Z"
     }
   },
   "ratings": {
