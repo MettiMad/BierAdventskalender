@@ -211,7 +211,7 @@ window.KALENDER_DATA = {
       "style": "Rotbier",
       "abv": "5.5",
       "addedBy": "Dirk",
-      "updatedAt": "2026-12-23T12:18:44.706Z"
+      "updatedAt": "2026-12-23T12:18:51.079Z"
     }
   },
   "ratings": {
@@ -713,6 +713,16 @@ window.KALENDER_DATA = {
         "total": 36,
         "comment": "",
         "updatedAt": "2026-12-13T20:46:33.348Z"
+      },
+      "Dirk": {
+        "optik": 4,
+        "geruch": 6,
+        "geschmack": 15,
+        "mundgefuehl": 4,
+        "abgang": 7,
+        "total": 36,
+        "comment": "",
+        "updatedAt": "2026-12-23T12:19:48.115Z"
       }
     },
     "6": {
@@ -785,16 +795,6 @@ window.KALENDER_DATA = {
         "total": 19,
         "comment": "",
         "updatedAt": "2026-12-14T10:14:43.165Z"
-      },
-      "Dirk": {
-        "optik": 3,
-        "geruch": 4,
-        "geschmack": 8,
-        "mundgefuehl": 3,
-        "abgang": 4,
-        "total": 22,
-        "comment": "",
-        "updatedAt": "2026-12-23T12:19:32.837Z"
       }
     },
     "7": {
@@ -1363,6 +1363,18 @@ window.KALENDER_DATA = {
         "total": 42,
         "comment": "",
         "updatedAt": "2026-12-21T06:37:04.520Z"
+      }
+    },
+    "23": {
+      "Dirk": {
+        "optik": 4,
+        "geruch": 8,
+        "geschmack": 9,
+        "mundgefuehl": 4,
+        "abgang": 5,
+        "total": 30,
+        "comment": "",
+        "updatedAt": "2026-12-23T12:18:46.041Z"
       }
     }
   }
