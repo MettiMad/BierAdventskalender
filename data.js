@@ -1296,6 +1296,16 @@ window.KALENDER_DATA = {
         "total": 35,
         "comment": "",
         "updatedAt": "2026-12-17T17:25:29.611Z"
+      },
+      "Franz": {
+        "optik": 3,
+        "geruch": 7,
+        "geschmack": 15,
+        "mundgefuehl": 4,
+        "abgang": 6,
+        "total": 35,
+        "comment": "",
+        "updatedAt": "2026-12-25T19:34:22.809Z"
       }
     },
     "18": {
