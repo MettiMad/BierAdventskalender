@@ -177,6 +177,15 @@ window.KALENDER_DATA = {
       "addedBy": "z.B.Lukas",
       "updatedAt": "2026-12-02T19:37:11.054Z"
     },
+    "18": {
+      "day": 18,
+      "name": "Füchschen Alt",
+      "brewery": "Brauerei im Füchschen",
+      "style": "Altbier",
+      "abv": "4,8%",
+      "addedBy": "Franz",
+      "updatedAt": "2026-12-25T19:18:22.839Z"
+    },
     "19": {
       "day": 19,
       "name": "Veltins helles",
