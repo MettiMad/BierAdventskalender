@@ -1185,7 +1185,7 @@ window.KALENDER_DATA = {
         "abgang": 6,
         "total": 32,
         "comment": "",
-        "updatedAt": "2026-12-27T19:12:35.964Z"
+        "updatedAt": "2026-12-27T19:12:40.065Z"
       }
     },
     "13": {
