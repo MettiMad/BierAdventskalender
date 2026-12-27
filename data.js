@@ -650,6 +650,16 @@ window.KALENDER_DATA = {
         "total": 37,
         "comment": "",
         "updatedAt": "2026-12-14T10:14:04.057Z"
+      },
+      "Maria": {
+        "optik": 4,
+        "geruch": 7,
+        "geschmack": 14,
+        "mundgefuehl": 4,
+        "abgang": 6,
+        "total": 35,
+        "comment": "",
+        "updatedAt": "2026-12-27T15:34:37.335Z"
       }
     },
     "5": {
