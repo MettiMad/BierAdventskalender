@@ -747,11 +747,11 @@ window.KALENDER_DATA = {
         "optik": 4,
         "geruch": 7,
         "geschmack": 13,
-        "mundgefuehl": 3,
-        "abgang": 6,
-        "total": 33,
+        "mundgefuehl": 4,
+        "abgang": 7,
+        "total": 35,
         "comment": "",
-        "updatedAt": "2026-12-27T15:35:37.718Z"
+        "updatedAt": "2026-12-27T15:36:32.345Z"
       }
     },
     "6": {
