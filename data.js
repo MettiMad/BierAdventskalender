@@ -927,7 +927,7 @@ window.KALENDER_DATA = {
         "abgang": 7,
         "total": 30,
         "comment": "",
-        "updatedAt": "2026-12-27T15:30:03.507Z"
+        "updatedAt": "2026-12-27T15:29:55.181Z"
       }
     },
     "9": {
@@ -1188,6 +1188,16 @@ window.KALENDER_DATA = {
         "total": 36,
         "comment": "",
         "updatedAt": "2026-12-15T21:00:20.378Z"
+      },
+      "Maria": {
+        "optik": 3,
+        "geruch": 6,
+        "geschmack": 14,
+        "mundgefuehl": 3,
+        "abgang": 5,
+        "total": 31,
+        "comment": "",
+        "updatedAt": "2026-12-27T15:30:51.339Z"
       }
     },
     "14": {
@@ -1272,6 +1282,16 @@ window.KALENDER_DATA = {
         "total": 31,
         "comment": "",
         "updatedAt": "2026-12-16T19:33:22.282Z"
+      },
+      "Maria": {
+        "optik": 4,
+        "geruch": 7,
+        "geschmack": 13,
+        "mundgefuehl": 3,
+        "abgang": 7,
+        "total": 34,
+        "comment": "",
+        "updatedAt": "2026-12-27T15:32:36.187Z"
       }
     },
     "16": {
@@ -1326,16 +1346,6 @@ window.KALENDER_DATA = {
         "total": 35,
         "comment": "",
         "updatedAt": "2026-12-25T19:34:22.809Z"
-      },
-      "Maria": {
-        "optik": 3,
-        "geruch": 8,
-        "geschmack": 13,
-        "mundgefuehl": 3,
-        "abgang": 7,
-        "total": 34,
-        "comment": "",
-        "updatedAt": "2026-12-27T15:31:32.962Z"
       }
     },
     "18": {
