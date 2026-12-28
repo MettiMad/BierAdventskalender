@@ -221,6 +221,15 @@ window.KALENDER_DATA = {
       "abv": "5.5",
       "addedBy": "Dirk",
       "updatedAt": "2026-12-23T12:18:51.079Z"
+    },
+    "24": {
+      "day": 24,
+      "name": "Pinkus Spezial",
+      "brewery": "",
+      "style": "",
+      "abv": "",
+      "addedBy": "Sascha",
+      "updatedAt": "2026-12-28T20:44:53.986Z"
     }
   },
   "ratings": {
