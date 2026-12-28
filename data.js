@@ -221,6 +221,15 @@ window.KALENDER_DATA = {
       "abv": "5.5",
       "addedBy": "Dirk",
       "updatedAt": "2026-12-23T12:18:51.079Z"
+    },
+    "24": {
+      "day": 24,
+      "name": "Pinkus Spezial",
+      "brewery": "",
+      "style": "",
+      "abv": "",
+      "addedBy": "Sascha",
+      "updatedAt": "2026-12-28T20:46:08.920Z"
     }
   },
   "ratings": {
@@ -1494,6 +1503,16 @@ window.KALENDER_DATA = {
         "total": 42,
         "comment": "",
         "updatedAt": "2026-12-21T06:37:04.520Z"
+      },
+      "Sascha": {
+        "optik": 3,
+        "geruch": 7,
+        "geschmack": 16,
+        "mundgefuehl": 3,
+        "abgang": 7,
+        "total": 36,
+        "comment": "",
+        "updatedAt": "2026-12-28T20:44:12.639Z"
       }
     },
     "23": {
@@ -1506,16 +1525,6 @@ window.KALENDER_DATA = {
         "total": 30,
         "comment": "",
         "updatedAt": "2026-12-23T12:18:46.041Z"
-      },
-      "Sascha": {
-        "optik": 4,
-        "geruch": 6,
-        "geschmack": 8,
-        "mundgefuehl": 3,
-        "abgang": 6,
-        "total": 27,
-        "comment": "",
-        "updatedAt": "2026-12-28T20:45:50.411Z"
       }
     }
   }
