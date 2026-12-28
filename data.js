@@ -1494,16 +1494,6 @@ window.KALENDER_DATA = {
         "total": 42,
         "comment": "",
         "updatedAt": "2026-12-21T06:37:04.520Z"
-      },
-      "Sascha": {
-        "optik": 3,
-        "geruch": 7,
-        "geschmack": 16,
-        "mundgefuehl": 3,
-        "abgang": 7,
-        "total": 36,
-        "comment": "",
-        "updatedAt": "2026-12-28T20:44:12.639Z"
       }
     },
     "23": {
@@ -1516,6 +1506,16 @@ window.KALENDER_DATA = {
         "total": 30,
         "comment": "",
         "updatedAt": "2026-12-23T12:18:46.041Z"
+      },
+      "Sascha": {
+        "optik": 4,
+        "geruch": 6,
+        "geschmack": 8,
+        "mundgefuehl": 4,
+        "abgang": 8,
+        "total": 30,
+        "comment": "",
+        "updatedAt": "2026-12-28T20:44:37.642Z"
       }
     }
   }
