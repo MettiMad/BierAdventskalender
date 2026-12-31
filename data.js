@@ -1489,6 +1489,16 @@ window.KALENDER_DATA = {
         "total": 34,
         "comment": "",
         "updatedAt": "2026-12-22T09:57:46.802Z"
+      },
+      "Dirk": {
+        "optik": 2,
+        "geruch": 6,
+        "geschmack": 13,
+        "mundgefuehl": 4,
+        "abgang": 5,
+        "total": 30,
+        "comment": "",
+        "updatedAt": "2026-12-31T06:49:56.465Z"
       }
     },
     "20": {
